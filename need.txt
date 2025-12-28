@@ -1,0 +1,66 @@
+@mobilprojedokuman%C4%B1.txt admin paneli ve kullanıcı paneli var mı dokumandakii her şey eksiksiz var mı projede ve tasarımı güzelleştir premium bir ekran sunsun giriş ekranı tasarımı güzel olsun. ve devamındaki arayüzleri de güzel olsun tasarımları premmum olsun obilet gibi .
+
+You are a senior Android UI/UX designer and Android developer.
+
+Design a modern, professional Android application UI similar to popular ticket booking apps like obilet, Booking.com, or airline apps.
+
+Project context:
+- Online Bus / Flight Reservation System
+- Target users: General consumers
+- Platform: Android (Android Studio)
+- Language: Kotlin
+- UI framework: XML layouts (NOT Jetpack Compose)
+- Architecture: MVVM compatible
+
+Design requirements:
+- Clean, minimal, professional UI
+- Modern Material Design 3 principles
+- Light theme first (optional dark theme support)
+- Smooth user flow and intuitive navigation
+- Use RecyclerView where applicable
+- Responsive layouts (must support screen rotation)
+- Professional color palette (similar to obilet style)
+
+Screens to design (minimum 5):
+1. Login / Register screen
+2. Home screen (search trips)
+3. Trip list screen (bus/flight list with RecyclerView)
+4. Seat selection screen (visual seat map)
+5. Reservation summary & confirmation screen
+6. Admin panel screen (add/delete trips)
+
+For each screen:
+- Describe UI/UX clearly
+- Provide XML layout code
+- Explain main components (TextView, RecyclerView, CardView, ConstraintLayout, etc.)
+- Follow best Android practices
+
+
+Visual style inspiration:
+- Similar to obilet mobile app
+- Rounded cards
+- Soft shadows
+- Clear typography
+- Emphasis on price, date, and route
+- Card-based trip listing
+- Clean seat selection grid with color-coded states
+
+
+Output format:
+- Separate XML files for each screen
+- File names like activity_login.xml, activity_home.xml, etc.
+- Compatible with Android Studio
+- Use ConstraintLayout as root where possible
+
+
+Admin panel:
+- Simple but professional UI
+- Add trip form
+- Delete trip list
+- RecyclerView usage
+- Clear separation from user screens
+
+
+This project will be evaluated by a university instructor.
+UI quality, professionalism, and widget usage are grading criteria.
+Design with academic evaluation standards in mind.

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Online Rezervasyon</string>
+    
+    <!-- Genel -->
+    <string name="welcome">Hoş Geldin</string>
+    <string name="logout">Çıkış Yap</string>
+    <string name="back">Geri</string>
+    <string name="cancel">İptal</string>
+    <string name="confirm">Onayla</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="ok">Tamam</string>
+    <string name="error">Hata</string>
+    <string name="success">Başarılı</string>
+    <string name="loading">Yükleniyor...</string>
+    
+    <!-- Giriş / Kayıt -->
+    <string name="login_title">Hoş Geldiniz</string>
+    <string name="login_subtitle">Hesabınıza giriş yapın</string>
+    <string name="username">Kullanıcı Adı</string>
+    <string name="password">Şifre</string>
+    <string name="login_button">GİRİŞ YAP</string>
+    <string name="register_link">Yeni misin? Hesap Oluştur</string>
+    <string name="admin_login">Operatör / Personel Girişi</string>
+    
+    <string name="register_title">Hesap Oluştur</string>
+    <string name="register_subtitle">Bilet almak için kayıt olun</string>
+    <string name="full_name">Ad Soyad</string>
+    <string name="email">E-posta</string>
+    <string name="phone">Telefon</string>
+    <string name="register_button">KAYIT OL</string>
+    
+    <string name="invalid_credentials">Geçersiz kullanıcı adı veya şifre</string>
+    <string name="fill_all_fields">Lütfen tüm alanları doldurun</string>
+    <string name="username_exists">Bu kullanıcı adı zaten kullanımda</string>
+    <string name="registration_success">Kayıt başarılı</string>
+    
+    <!-- Ana Sayfa -->
+    <string name="where_to_go">Nereye gitmek istiyorsun?</string>
+    <string name="from_where">Nereden?</string>
+    <string name="to_where">Nereye?</string>
+    <string name="find_ticket">Bilet Bul</string>
+    <string name="my_tickets">Biletlerim</string>
+    <string name="results">Sonuçlar</string>
+    <string name="bus_ticket">Otobüs Bileti</string>
+    <string name="flight_ticket">Uçak Bileti</string>
+    <string name="select_city">Şehir Seçin</string>
+    <string name="search_city">Şehir ara...</string>
+    
+    <!-- Filtre -->
+    <string name="sort_filter">Sırala ve Filtrele</string>
+    <string name="sort_by_price">Fiyata Göre Sırala</string>
+    <string name="price_ascending">Fiyat Artan</string>
+    <string name="price_descending">Fiyat Azalan</string>
+    <string name="filter_by_time">Saate Göre Filtrele</string>
+    <string name="morning">Sabah (06:00 - 12:00)</string>
+    <string name="afternoon">Öğleden Sonra (12:00 - 18:00)</string>
+    <string name="evening">Akşam (18:00 - 00:00)</string>
+    <string name="apply">Uygula</string>
+    
+    <!-- Koltuk Seçimi -->
+    <string name="seat_selection">Koltuk Seçimi</string>
+    <string name="empty_seat">Boş</string>
+    <string name="taken_seat">Dolu</string>
+    <string name="your_seat">Seçilen</string>
+    <string name="seats_selected">%d Koltuk Seçildi</string>
+    <string name="total_price">Toplam: %s TL</string>
+    <string name="continue_button">Devam Et</string>
+    <string name="select_at_least_one">En az bir koltuk seçin</string>
+    <string name="seat_occupied">Koltuk %d zaten dolu!</string>
+    <string name="max_seats">En fazla 3 koltuk seçebilirsiniz!</string>
+    <string name="selected_seat">Koltuk %d seçildi</string>
+    <string name="removed_seat">Koltuk %d kaldırıldı</string>
+    
+    <!-- Rezervasyon Onay -->
+    <string name="confirm_booking">Rezervasyonu Onayla</string>
+    <string name="confirm_booking_message">%d koltuk için %s TL ödeme yapılacak. Onaylıyor musunuz?</string>
+    <string name="booking_success">Rezervasyon başarıyla tamamlandı!</string>
+    
+    <!-- Bilet Detayı -->
+    <string name="booking_confirmed">Rezervasyon Onaylandı!</string>
+    <string name="e_ticket">E-BİLET</string>
+    <string name="date">Tarih</string>
+    <string name="time">Saat</string>
+    <string name="seat">Koltuk</string>
+    <string name="seats">Koltuklar</string>
+    <string name="total_paid">TOPLAM ÖDENEN</string>
+    <string name="share_ticket">Bileti Paylaş</string>
+    <string name="back_to_home">Ana Sayfaya Dön</string>
+    <string name="share_text">%s\'dan %s\'a %s tarihinde saat %s\'de bilet aldım. Koltuk(lar): %s</string>
+    
+    <!-- Rezervasyon Geçmişi -->
+    <string name="my_reservations">Rezervasyonlarım</string>
+    <string name="no_reservations">Henüz rezervasyonunuz yok</string>
+    <string name="cancel_reservation">Rezervasyonu İptal Et</string>
+    <string name="cancel_confirm_message">Bu rezervasyonu iptal etmek istediğinize emin misiniz?\n\nGüzergah: %s -> %s\nKoltuk: %d</string>
+    <string name="reservation_cancelled">Rezervasyon iptal edildi</string>
+    
+    <!-- Profil -->
+    <string name="my_profile">Profilim</string>
+    <string name="passenger">Yolcu</string>
+    <string name="administrator">Yönetici</string>
+    <string name="reservations">Rezervasyonlar</string>
+    <string name="favorites">Favoriler</string>
+    
+    <!-- Admin -->
+    <string name="admin_panel">YÖNETİCİ PANELİ</string>
+    <string name="operator_portal">OPERATÖR PORTALI</string>
+    <string name="secure_access">Güvenli Erişim</string>
+    <string name="login_to_dashboard">Panele Giriş Yap</string>
+    <string name="employee_id">PERSONEL ID / KULLANICI ADI</string>
+    <string name="access_dashboard">Panele Eriş</string>
+    <string name="access_denied">Erişim Reddedildi: Geçersiz bilgiler veya yetki yok</string>
+    
+    <string name="total_trips">Toplam Sefer</string>
+    <string name="revenue">Gelir</string>
+    <string name="trip_management">SEFER YÖNETİMİ</string>
+    <string name="create_new_trip">Yeni Sefer Oluştur</string>
+    <string name="origin_hint">Kalkış (örn. İstanbul)</string>
+    <string name="destination_hint">Varış (örn. Ankara)</string>
+    <string name="date_format">YYYY-AA-GG</string>
+    <string name="time_format">SS:DD</string>
+    <string name="price_tl">Fiyat (TL)</string>
+    <string name="publish_trip">Seferi Yayınla</string>
+    <string name="quick_actions">HIZLI İŞLEMLER</string>
+    <string name="enter_trip_id">Silinecek Sefer ID</string>
+    <string name="delete">Sil</string>
+    <string name="trip_published">Sefer başarıyla yayınlandı</string>
+    <string name="trip_deleted">Sefer silindi</string>
+    <string name="trip_not_found">Sefer bulunamadı</string>
+    <string name="invalid_price">Geçersiz fiyat</string>
+    <string name="trip_type">Sefer Tipi</string>
+    <string name="bus">Otobüs</string>
+    <string name="flight">Uçak</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_trips">Seferler</string>
+    <string name="nav_tickets">Biletlerim</string>
+    <string name="nav_profile">Profil</string>
+    
+    <!-- Validation Errors -->
+    <string name="error_empty_name">Lütfen adınızı girin</string>
+    <string name="error_empty_username">Lütfen kullanıcı adı girin</string>
+    <string name="error_empty_password">Lütfen şifre girin</string>
+    <string name="error_short_password">Şifre en az 3 karakter olmalı</string>
+    <string name="user_created">Kullanıcı oluşturuldu ✓</string>
+    
+    <!-- Favorites & Reservations -->
+    <string name="my_favorites">Favorilerim</string>
+    <string name="no_favorites">Henüz favoriniz yok.</string>
+    <string name="register">KAYIT OL</string>
+</resources>

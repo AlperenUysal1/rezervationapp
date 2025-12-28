@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"
+    android:layout_marginHorizontal="4dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    app:cardBackgroundColor="@color/surface_color">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+        
+        <!-- Favorite Icon - Material Style -->
+        <ImageView
+            android:id="@+id/ivFavorite"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_star_outline"
+            android:padding="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <!-- Origin City -->
+        <TextView
+            android:id="@+id/tvTripOrigin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="İstanbul"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tvRouteArrow"
+            android:layout_marginEnd="8dp"/>
+            
+        <!-- Arrow -->
+        <TextView
+            android:id="@+id/tvRouteArrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="→"
+            android:textSize="18sp"
+            android:textColor="@color/brand_primary"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvTripOrigin"
+            app:layout_constraintBottom_toBottomOf="@id/tvTripOrigin"/>
+            
+        <!-- Destination City -->
+        <TextView
+            android:id="@+id/tvTripDestination"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Ankara"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:gravity="end"
+            app:layout_constraintStart_toEndOf="@id/tvRouteArrow"
+            app:layout_constraintEnd_toStartOf="@id/ivFavorite"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"/>
+            
+        <!-- Divider -->
+        <View
+            android:id="@+id/divider"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginVertical="12dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTripOrigin"/>
+            
+        <!-- Time -->
+        <ImageView
+            android:id="@+id/icTime"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@android:drawable/ic_menu_recent_history"
+            app:tint="@color/text_secondary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/divider"/>
+            
+        <TextView
+            android:id="@+id/tvTripTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10:00"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary"
+            app:layout_constraintStart_toEndOf="@id/icTime"
+            app:layout_constraintTop_toTopOf="@id/icTime"
+            app:layout_constraintBottom_toBottomOf="@id/icTime"
+            android:layout_marginStart="6dp"/>
+
+        <!-- Date -->
+        <ImageView
+            android:id="@+id/icDate"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@android:drawable/ic_menu_my_calendar"
+            app:tint="@color/text_secondary"
+            app:layout_constraintStart_toEndOf="@id/tvTripTime"
+            app:layout_constraintTop_toTopOf="@id/icTime"
+            android:layout_marginStart="16dp"/>
+            
+        <TextView
+            android:id="@+id/tvTripDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="30 Ara"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary"
+            app:layout_constraintStart_toEndOf="@id/icDate"
+            app:layout_constraintTop_toTopOf="@id/icDate"
+            app:layout_constraintBottom_toBottomOf="@id/icDate"
+            android:layout_marginStart="6dp"/>
+
+        <!-- Price -->
+        <TextView
+            android:id="@+id/tvTripPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="500 TL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/brand_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/divider"/>
+            
+        <!-- Trip ID (subtle) -->
+        <TextView
+            android:id="@+id/tvTripId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ID: 1"
+            android:textSize="10sp"
+            android:textColor="@color/text_hint"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/icTime"
+            android:layout_marginTop="8dp"/>
+            
+        <!-- Trip Type Badge -->
+        <TextView
+            android:id="@+id/tvTripType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OTOBÜS"
+            android:textSize="10sp"
+            android:textColor="@color/white"
+            android:background="@color/brand_secondary"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTripPrice"
+            android:layout_marginTop="4dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

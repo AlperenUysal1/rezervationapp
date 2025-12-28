@@ -1,0 +1,39 @@
+	PROJE
+	
+Proje Veriliş Tarihi: 30 Kasım 2025
+Grupların Bildirilmesi: 7 Aralık 2025 (Link: https://forms.gle/vkwtAsEeC8jWBH187)
+Proje Teslim ve Kontrol Tarihi: 29 Aralık 2025 Ders saatinde
+
+Bazı önemli noktalar:
+1.	Gruplar en fazla 4 kişiden oluşabilir. Tek kişi yapacakların da grubunu bildirmesi gerekmektedir.
+2.	Sonradan grup değişimi yapılmayacaktır.
+3.	Proje kontrolü bilgisayar başında ders saatinde yapılacaktır.
+4.	Grubun tüm üyelerinin kontrole gelmesi zorunludur. Kontrole gelmeyen öğrenciler SIFIR alacaktır.
+5.	Kontrol sırasında grubun her üyesi sorulan sorulara cevap verebilmelidir.
+6.	Her üye sorulan sorulara verdikleri cevaplara göre farklı not alabilir.
+7.	Ödevin proje klasörü ve rapor, zip formatında sıkıştırılarak EgeDers’e yüklenmelidir. Dosyanın adı grup üyelerinin numaralarının arada alt çizgi (_) olacak şekilde birleştirilmesiyle oluşacaktır. (Ör: 05180000650_05180000888.zip)
+8.	Kopya çektiği tespit edilen ödevler SIFIR puan alacaktır. O yüzden herkes kendi kodunu kendisi yazsın.
+9.	Rapor teslim etmeniz gerekmektedir. Raporunuzda, sistem özellikleri, kaynak kodları ve ekran görüntüleri koymanız yeterlidir. Kaynak kodda detaylı yorum satırları ile açıklama yapılmalıdır.
+10.	Notlandırmada, uygulamanın tasarımı, sahip olduğu özellikler, harcanan zaman, görselliği ve profesyonelliği de dikkate alınacaktır. Farklı widgetların kullanılması bu açıdan önemlidir.
+11.	Kotlin dilini kullanabilirsiniz.
+12.	Flutter ve iOS platformlarını da kullanabilirsiniz. Yalnız ara sınav ve final sınavlarında derste işlediğimiz Android platformuyla ilgili sorular geleceğini göz önünde bulundurunuz.
+
+
+
+
+
+
+Gereksinimler:
+1.	Online Rezervasyon (Otobüs/Uçak) Sistemi, kullanıcıların otobüs ya da uçak seferlerini görüntüleyip, koltuk seçerek rezervasyon yapmalarını sağlayan bir sistemdir. Admin kullanıcılar ise sefer ekleyebilir ve iptal edebilir.
+2.	Aşağıdaki temel özellikler olmalıdır:
+•	Kullanıcı kayıt/giriş sistemi
+•	Sefer listeleme ve sorgulama
+•	Koltuk durumunu görsel olarak gösterme
+•	Rezervasyon oluşturma, iptal etme
+•	Admin paneli (sefer ekleme/silme)
+3.	Proje kontrolünün hızlı yapılabilmesi için hazır yaratılmış kullanıcılar ve seferler oluşturunuz. Yeni kullanıcılar ve seferler kontrol sırasında da yaratılabilmelidir.
+4.	Yukarıdaki gereksinimlere ek olarak iyi bir örnek olabileceğini düşündüğünüz bir işlev veya özellik varsa bu işlevi yazılımınıza ekleyebilirsiniz.  
+5.	Uygulamada en az 5 ekran olmalıdır.
+6.	Geliştirdiğiniz uygulama cihazın ve ekranın çevrilmesinden etkilenmemelidir.
+7.	RecyclerView veya benzeri bir widget kullanılmalıdır.
+8.	İstediğiniz bir amaçla, örtülü intent ile harici uygulamalar ile veri paylaşımı olmalı.
